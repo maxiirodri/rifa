@@ -6,7 +6,7 @@ const rifas = {
     equipo1: {
         nombre: "POCO F8 ULTRA",
         imagen: "img/poco.JPEG",
-        video: "https://youtube.com",
+        video: "",
         total: 200,
         precio: 5000,                     // precio por número en pesos
         comprados: [3, 7, 15]
@@ -14,6 +14,7 @@ const rifas = {
     equipo2: {
         nombre: "PC GAMER ENTRADA",
         imagen: "img/pc.JPEG",
+        video: "",
         total: 250,
         precio: 3000,
         comprados: [1, 10, 25]
