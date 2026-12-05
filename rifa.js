@@ -14,7 +14,7 @@ const rifas = {
     equipo2: {
         nombre: "PC GAMER ENTRADA",
         imagen: "img/pc.JPEG",
-        total: 50,
+        total: 250,
         precio: 3000,
         comprados: [1, 10, 25]
     }
