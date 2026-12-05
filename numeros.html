@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifando - Elegí tus números</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Vista previa al compartir (ver nota más abajo) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rifando - Elegí tus números">
+    <meta property="og:description" content="Elegí tu número y participá en la rifa.">
+    <meta property="og:image" content="https://TU-SITIO.com/img/equipo1.jpg">
+</head>
+<body>
+    <header>
+        <h1 id="titulo-pagina">Rifando</h1>
+    </header>
+
+    <main>
+        <section>
+            <figure class="card">
+                <button type="button" id="ampliar" class="img-ampliable" aria-label="Ampliar imagen">
+                    <img id="imagen" src="" alt="">
+                </button>
+                <figcaption>
+                    <span id="titulo"></span>
+                    <a id="video" href="#" target="_blank" rel="noopener" hidden>▶ Ver video del equipo</a>
+                </figcaption>
+            </figure>
+
+            <div id="contenido">
+                <p id="precio-info" class="precio"></p>
+
+                <p id="quedan" class="quedan"></p>
+                <div class="progreso" aria-hidden="true">
+                    <div id="barra" class="barra"></div>
+                </div>
+
+                <h2>Elegí tus números</h2>
+                <p class="leyenda">
+                    <span class="muestra libre"></span> Libre
+                    <span class="muestra comprado"></span> Comprado
+                    <span class="muestra elegido"></span> Elegido
+                </p>
+
+                <div id="numeros" class="numeros"></div>
+
+                <p id="resumen" class="resumen">No elegiste ningún número todavía.</p>
+
+                <label for="nombre" class="etiqueta">Tu nombre</label>
+                <input id="nombre" type="text" placeholder="Ej: Juan Pérez" autocomplete="name">
+
+                <button id="confirmar" type="button" disabled>Confirmar</button>
+            </div>
+
+            <p><a href="index.html">← Volver a las rifas</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Maximiliano Rodriguez</p>
+        <p>Contacto</p>
+        <a href="https://wa.me/5492477337784" target="_blank">Whatsapp</a>
+        <a href="">Facebook</a>
+        <a href="">TikTok</a>
+    </footer>
+
+    <a class="wpp-flotante" href="https://wa.me/5492477337784" target="_blank"
+       aria-label="Escribinos por WhatsApp">💬 WhatsApp
+    </a>
+    <dialog id="visor" class="visor" aria-label="Imagen ampliada">
+        <button type="button" class="visor-cerrar" aria-label="Cerrar imagen">✕</button>
+        <img id="visor-img" src="" alt="">
+    </dialog>
+
+    <script src="rifa.js"></script>
+</body>
+</html>
