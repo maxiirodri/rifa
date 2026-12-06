@@ -9,7 +9,7 @@ const rifas = {
         video: "",
         total: 200,
         precio: 5000,                     // precio por número en pesos
-        comprados: [3, 7, 15]
+        comprados: []
     },
     equipo2: {
         nombre: "PC GAMER ENTRADA",
@@ -17,7 +17,7 @@ const rifas = {
         video: "",
         total: 250,
         precio: 3000,
-        comprados: [1, 10, 25]
+        comprados: []
     }
 };
 
